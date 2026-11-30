@@ -6,7 +6,7 @@
 \header {
   title     = \markup \bold \italic "Ricercare I in g-moll"
   composer  = "Domenico Gabrielli"
-  arranger  = "(1651-1660)"
+  arranger  = "(1651-1690)"
   enteredby = "cellist (2026-11-17)"
   piece     = "\"Ricercari, canone e sonate per violoncello\", Nr. 1 (1689)"
 }
