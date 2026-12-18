@@ -2,7 +2,7 @@ vb = \relative c' {
   \voiceconsts
 
   \repeat volta 2 {
-    r8 b\f b4
+    \grace s16 r8 b\f b4
     r8 <a es'>-!\p r <a es'>-!
     r d-! r <g, es'>-!
     c-!\pp c-! b r

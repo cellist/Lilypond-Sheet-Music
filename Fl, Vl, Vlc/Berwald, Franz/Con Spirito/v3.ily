@@ -3,7 +3,7 @@ vc = \relative c {
   \clef "bass"
   
   \repeat volta 2 {
-    b8\f <f' d'> <f d'>4
+    \grace s16 b8\f <f' d'> <f d'>4
     f8-!\p c'-! f,-! c'-!
     g-! b-! es,-! b'-!
     <d, a'>-!\pp <d a'>-! g r
